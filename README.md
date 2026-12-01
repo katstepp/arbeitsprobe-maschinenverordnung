@@ -2,7 +2,7 @@ Wann werden Sie zum Hersteller?
 
 Interaktive Micro-Learning-Einheit zur wesentlichen Veränderung nach der neuen EU-Maschinenverordnung (EU) 2023/1230, die ab dem 20. Januar 2027 gilt.
 
-Live ansehen: [Link zur GitHub-Pages-Seite]
+Live ansehen: https://katstepp.github.io/arbeitsprobe-maschinenverordnung/ 
 
 Worum es geht
 
